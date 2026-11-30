@@ -83,6 +83,8 @@ This lab helped me understand how a larger network can be divided into smaller s
 
 I also learned that devices in separate IP networks require routing in order to communicate.
 
+The IP address and subnet mask work together to determine which network a device belongs to. You cannot determine that from the third octet alone.
+
 ## 📁 Project Files
 
 | File | Description |
