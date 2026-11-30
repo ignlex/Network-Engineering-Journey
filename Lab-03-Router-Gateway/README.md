@@ -85,3 +85,5 @@ When testing a connection, I learned that seeing messages appear on the screen d
 **The ping results are where I verify whether communication is working.**
 
 - Successful communication: Replies from the destination containing bytes, time, and TTL indicate that the destination responded
+
+- The third octet identifies the network, while the fourth octet indentifies a device within that network.
