@@ -114,7 +114,7 @@ My results showed:
 
 Both VLANs were active, and all four switch ports were assigned correctly.
 
-![VLAN Configuration Results](./VLANs active.png)
+![VLAN Configuration Results](./VLANs-active.png)
 
 ---
 
