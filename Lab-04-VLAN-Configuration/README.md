@@ -114,7 +114,7 @@ My results showed:
 
 Both VLANs were active, and all four switch ports were assigned correctly.
 
-![VLAN Configuration Results](./VLANs-active.png)
+![VLAN Configuration Results](./VLANs%20active.png)
 
 ---
 
@@ -138,7 +138,7 @@ Result: Successful.
 
 The first test failed because PC0 and PC2 belong to different VLANs and different IP networks. The second test succeeded because both PCs belong to the same VLAN and IP network.
 
-![Test 1 - VLAN 10 Connectivity](./Test-1.png)
+![Test 1 - VLAN 10 Connectivity](./Test%201.png)
 
 ### Test 2 — Testing from VLAN 20
 
@@ -154,7 +154,7 @@ Result: Failed.
 
 This confirmed the same behavior from the other VLAN. Devices within VLAN 20 could communicate, but communication with VLAN 10 was unsuccessful.
 
-![Test 2 - VLAN 20 Connectivity](./Test-2.png)
+![Test 2 - VLAN 20 Connectivity](./Test%202.png)
 
 ---
 
