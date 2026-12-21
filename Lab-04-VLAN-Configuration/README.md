@@ -34,7 +34,7 @@ Each PC was connected to the switch using a different FastEthernet port.
 
 I left the default gateway fields blank because this lab did not include a router.
 
-![Lab 4 Network Topology](./Lab-04-VLAN-Configuration.png)
+![Lab 4 Network Topology](./topology.png)
 
 ---
 
