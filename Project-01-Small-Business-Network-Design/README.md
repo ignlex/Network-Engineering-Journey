@@ -76,7 +76,7 @@ I used the ping command to test communication between devices in different depar
 
 ### Test 1 — IT to Sales
 
-![IT to Sales Ping Test](IT-to-Sales-Ping.png)
+![IT to Sales Ping Test](ping%20works%201.png)
 
 I tested connectivity from the IT department to a Sales department device at `192.168.3.11`.
 
@@ -89,7 +89,7 @@ The first request timed out, but the following three requests received successfu
 
 ### Test 2 — HR to IT
 
-![HR to IT Ping Test](HR-to-IT-Ping.png)
+![HR to IT Ping Test](ping%20works%202.png)
 
 I also tested connectivity from the HR department to an IT department device at `192.168.1.10`.
 
